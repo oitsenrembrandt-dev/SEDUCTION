@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seduction</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <!-- SLOGAN -->
+    <div class="slogan">
+      <p>"NO TENGAS MIEDO AL HEDONISTA QUE VIVE EN TI"</p>
+    </div>
+    <!-- NAV -->
+    <nav>
+      <h1 class="logo">Seduction</h1>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#nosotros">Sobre Nosotros</a></li>
+        <li><a href="#carrito">Carrito</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- INICIO -->
+  <section id="inicio" class="inicio">
+    <img src="https://i.postimg.cc/rs3td0RT/unnamed.jpg" alt="Banner erótico">
+  </section>
+
+  <!-- CATALOGO -->
+  <section id="catalogo" class="seccion">
+    <h2>Catálogo</h2>
+    <div class="productos">
+
+      <!-- Producto 1 -->
+      <div class="producto">
+        <img src="https://i.postimg.cc/MpcQ8Y40/IMG-20251003-162023-1.jpg" alt="Látigo 45cm">
+        <h3>Látigo 45cm</h3>
+        <p class="precio">$25.000 COP</p>
+        <button onclick="agregarAlCarrito('Látigo 45cm', 25000)">Agregar al Carrito</button>
+      </div>
+
+      <!-- Producto 2 -->
+      <div class="producto">
+        <img src="https://i.postimg.cc/N0NGfKnM/IMG-20251003-161935-3.jpg" alt="Esposas Manos">
+        <h3>Esposas Manos</h3>
+        <p class="precio">$22.000 COP</p>
+        <button onclick="agregarAlCarrito('Esposas Manos', 22000)">Agregar al Carrito</button>
+      </div>
+
+      <!-- Producto 3 -->
+      <div class="producto">
+        <img src="https://i.postimg.cc/yxL20RFh/IMG-20251003-170217.jpg" alt="Máscara Pet">
+        <h3>Máscara Pet</h3>
+        <p class="precio">$113.999 COP</p>
+        <button onclick="agregarAlCarrito('Máscara Pet', 113999)">Agregar al Carrito</button>
+      </div>
+
+      <!-- Producto 4 -->
+      <div class="producto">
+        <img src="https://i.postimg.cc/FsjTt3f8/IMG-20251003-161952.jpg" alt="Tapa Ojos Tradicional">
+        <h3>Tapa Ojos Tradicional</h3>
+        <p class="precio">$9.800 COP</p>
+        <button onclick="agregarAlCarrito('Tapa Ojos Tradicional', 9800)">Agregar al Carrito</button>
+      </div>
+
+      <!-- Producto 5 -->
+      <div class="producto">
+        <img src="https://i.postimg.cc/tRDgBmkB/IMG-20251003-170422-1.jpg" alt="Tapa Ojos Diseño en X">
+        <h3>Tapa Ojos Diseño en X</h3>
+        <p class="precio">$32.600 COP</p>
+        <button onclick="agregarAlCarrito('Tapa Ojos Diseño en X', 32600)">Agregar al Carrito</button>
+      </div>
+
+      <!-- Producto 6 -->
+      <div class="producto">
+        <img src="https://i.postimg.cc/9MLjYs2b/IMG-20251003-170403.jpg" alt="Fusta Corazón 38cm">
+        <h3>Fusta Corazón 38cm</h3>
+        <p class="precio">$29.300 COP</p>
+        <button onclick="agregarAlCarrito('Fusta Corazón 38cm', 29300)">Agregar al Carrito</button>
+      </div>
+
+      <!-- Producto 7 -->
+      <div class="producto">
+        <img src="https://i.postimg.cc/zvkph11r/IMG-20251003-170519.jpg" alt="Collar Cadena-Broche">
+        <h3>Collar Cadena-Broche</h3>
+        <p class="precio">$29.300 COP</p>
+        <button onclick="agregarAlCarrito('Collar Cadena-Broche', 29300)">Agregar al Carrito</button>
+      </div>
+
+      <!-- Producto 8 -->
+      <div class="producto">
+        <img src="https://i.postimg.cc/LXDZB4hk/IMG-20251003-170612.jpg" alt="Arnés Dionisio">
+        <h3>Arnés Dionisio</h3>
+        <p class="precio">$117.250 COP</p>
+        <button onclick="agregarAlCarrito('Arnés Dionisio', 117250)">Agregar al Carrito</button>
+      </div>
+
+      <!-- Producto 9 -->
+      <div class="producto">
+        <img src="https://i.postimg.cc/Qd79YJHT/IMG-20251003-170559.jpg" alt="Máscara Conejo">
+        <h3>Máscara Conejo</h3>
+        <p class="precio">$52.000 COP</p>
+        <button onclick="agregarAlCarrito('Máscara Conejo', 52000)">Agregar al Carrito</button>
+      </div>
+
+      <!-- Producto 10 -->
+      <div class="producto">
+        <img src="https://i.postimg.cc/TPwwMjPH/IMG-20251003-170303.jpg" alt="Conjunto Atrevida">
+        <h3>Conjunto Atrevida</h3>
+        <p class="precio">$123.700 COP</p>
+        <button onclick="agregarAlCarrito('Conjunto Atrevida', 123700)">Agregar al Carrito</button>
+      </div>
+
+      <!-- Producto 11 -->
+      <div class="producto">
+        <img src="https://i.postimg.cc/kghCS0nB/IMG-20251003-170318-1.jpg" alt="Conjunto Seductor">
+        <h3>Conjunto Seductor</h3>
+        <p class="precio">$114.000 COP</p>
+        <button onclick="agregarAlCarrito('Conjunto Seductor', 114000)">Agregar al Carrito</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SOBRE NOSOTROS -->
+  <section id="nosotros" class="seccion">
+    <h2>Sobre Nosotros</h2>
+    <p>
+      Somos una empresa dedicada en transformar la experiencia íntima en las personas 
+      con nuestros productos eróticos en cuero de alta calidad, ofreciendo una asesoría 
+      personalizada acompañada de una perspectiva respetuosa, inclusiva y libre de tabúes.
+      MISION= queremos brindar a nuestros clientes productos de cuero de la mejor calidad que promuevan bienestar y placer.VISION= en los proximos 2 años queremos posicionarnos en el mercado de colombia con pructos de calidad dando atencion profesional y exclusiva.
+    </p>
+  </section>
+
+  <!-- CARRITO -->
+  <section id="carrito" class="seccion">
+    <h2>Carrito de Compras</h2>
+    <ul id="listaCarrito"></ul>
+    <p id="total"></p>
+    <button onclick="mostrarOpcionesPago()">Finalizar Compra</button>
+    <div id="opcionesPago" style="display:none;">
+      <button onclick="pagoEfectivo()">Pagar en Efectivo (Contra Entrega)</button>
+      <a href="https://www.nequi.com.co/" target="_blank" class="btn-nequi">Pagar con Nequi (3105737092)</a>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="seccion">
+    <h2>Contacto</h2>
+    <a href="https://wa.me/573105737092" target="_blank" class="btn-whatsapp">WhatsApp</a>
+    <a href="https://www.instagram.com/seduction.desire?igsh=MTMxeXh5cnFuZDQzZA==" target="_blank" class="btn-instagram">Instagram</a>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
